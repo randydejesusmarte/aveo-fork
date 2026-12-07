@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../../services/launcher/app_launcher_service.dart';
 import '../../theme/app_theme.dart';
@@ -42,7 +42,7 @@ class AppLauncherDialog extends StatelessWidget {
                     decoration: BoxDecoration(
                       color: AppTheme.cardDark,
                       borderRadius: BorderRadius.circular(14),
-                      border: Border.all(color: app.accentColor.withOpacity(0.6), width: 1.5),
+                      border: Border.all(color: app.accentColor.withValues(alpha: 0.6), width: 1.5),
                     ),
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,

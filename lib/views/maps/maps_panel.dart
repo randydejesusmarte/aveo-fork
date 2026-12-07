@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 import '../../services/maps/routing_service.dart';
@@ -86,7 +86,7 @@ class _MapsPanelState extends State<MapsPanel> {
               child: Column(
                 children: [
                   Card(
-                    color: AppTheme.surfaceDark.withOpacity(0.92),
+                    color: AppTheme.surfaceDark.withValues(alpha: 0.92),
                     elevation: 6,
                     child: Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
@@ -157,7 +157,7 @@ class _MapsPanelState extends State<MapsPanel> {
                 left: 16,
                 right: 80,
                 child: Card(
-                  color: AppTheme.surfaceDark.withOpacity(0.94),
+                  color: AppTheme.surfaceDark.withValues(alpha: 0.94),
                   child: Padding(
                     padding: const EdgeInsets.all(12),
                     child: Row(
@@ -165,7 +165,7 @@ class _MapsPanelState extends State<MapsPanel> {
                         Container(
                           padding: const EdgeInsets.all(10),
                           decoration: BoxDecoration(
-                            color: AppTheme.cyanAccent.withOpacity(0.2),
+                            color: AppTheme.cyanAccent.withValues(alpha: 0.2),
                             shape: BoxShape.circle,
                           ),
                           child: const Icon(Icons.alt_route_rounded, color: AppTheme.cyanAccent),

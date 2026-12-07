@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../models/fuel_entry.dart';
 import '../../theme/app_theme.dart';
 
@@ -93,7 +93,7 @@ class _DialogFuelEntryState extends State<DialogFuelEntry> {
                   decoration: BoxDecoration(
                     color: AppTheme.cardDark,
                     borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: AppTheme.amberWarning.withOpacity(0.5)),
+                    border: Border.all(color: AppTheme.amberWarning.withValues(alpha: 0.5)),
                   ),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,

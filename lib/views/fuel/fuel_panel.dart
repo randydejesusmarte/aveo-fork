@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../../models/fuel_entry.dart';
 import '../../services/fuel/fuel_service.dart';
@@ -122,7 +122,7 @@ class FuelPanel extends StatelessWidget {
                                           Container(
                                             padding: const EdgeInsets.all(10),
                                             decoration: BoxDecoration(
-                                              color: AppTheme.amberWarning.withOpacity(0.15),
+                                              color: AppTheme.amberWarning.withValues(alpha: 0.15),
                                               shape: BoxShape.circle,
                                             ),
                                             child: const Icon(Icons.local_gas_station_rounded, color: AppTheme.amberWarning, size: 24),

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../../services/obd/dtc_descriptions.dart';
 import '../../services/obd/obd_pid_catalog.dart';
@@ -173,8 +173,8 @@ class ObdDiagnosticsPanel extends StatelessWidget {
                                     padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                                     decoration: BoxDecoration(
                                       color: data.dtcCodes.isEmpty
-                                          ? AppTheme.greenSuccess.withOpacity(0.2)
-                                          : AppTheme.redCritical.withOpacity(0.2),
+                                          ? AppTheme.greenSuccess.withValues(alpha: 0.2)
+                                          : AppTheme.redCritical.withValues(alpha: 0.2),
                                       borderRadius: BorderRadius.circular(10),
                                       border: Border.all(
                                         color: data.dtcCodes.isEmpty ? AppTheme.greenSuccess : AppTheme.redCritical,
@@ -277,7 +277,7 @@ class ObdDiagnosticsPanel extends StatelessWidget {
       decoration: BoxDecoration(
         color: AppTheme.surfaceDark,
         borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: severityColor.withOpacity(0.5)),
+        border: Border.all(color: severityColor.withValues(alpha: 0.5)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
